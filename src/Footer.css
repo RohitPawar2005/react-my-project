@@ -1,0 +1,35 @@
+
+.foot-panel1{
+    background-color: black;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px white;
+}
+.foot-panel2{
+    color: #E6E6E6;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+   
+}
+
+ul {
+    margin-top: 20px;
+}
+ul a {
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+
+
+.rohit{
+    background: rgb(158, 4, 4);
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
