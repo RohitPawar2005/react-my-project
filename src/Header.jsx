@@ -53,7 +53,7 @@ function App(){
 
       <div className=" w-100 gap-1 flex items-center  bg-white">
         <br />
-      {/* <img src={pic3} alt=""  /> */}
+      <img src={pic3} alt=""  />
       <img src={pic4} alt="" />
       <br />
       <img src={pic5} alt=""/>

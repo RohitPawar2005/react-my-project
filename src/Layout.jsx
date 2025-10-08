@@ -56,16 +56,31 @@ function Layout() {
                       </header>
                         <   Outlet/>
                     <div>
+
+                      <div className="w-full h-[100%] bg-amber-200 relative" >
+                        <div className="w-full h-[100vh]">
+                          <img src={pic2} alt="" className="w-full" /> 
+
+
+                         <h1 className="mt-[-50%] ml-[2%] text-6xl text-amber-50 text-shadow-lg">Festive Specials <br />to Timeless Favourites ? </h1>
+                         <h1 className="mt-[8%] ml-[2%] text-3xl text-amber-50">FIND SOMETHING TO SWEETEN EVERY MOMENT UNDER ONE <br /> ROOF</h1>
+
+                         <button className=" mt-[-27%]w-42 h-10 bg-amber-300 rounded-md ml-10 mt-4 hover:h-px">Explore More</button>
+                        </div>
+
+                      </div>
                     
-                    <img src={pic2} alt="" className="w-full" /> 
+
+                </div>
             
-                 
+                 <div className="mt-[20%]">
+
                   <h1 style={{ textAlign: 'center'  }} className=" bg-white h-20 text-4xl text-amber-800  ">CURATED BY POPULAR DEMAND </h1>
                   <Porops></Porops>
                  
-                </div>
+                 </div>
                 <br /><br />
-                <div  style={{ textAlign: 'center',margin: 'top' }} className="h-100 bg-sky-200 italic text-5xl font-bold">
+                <div  style={{ textAlign: 'center',margin: 'top' }} className="h-100  bg-sky-200 italic text-5xl font-bold">
                    <h1>Flavours for Every Moment </h1>
                    <div className="flex justify-center gap-22 m-10 h-30">
                    <img src={pic7} alt="" />
