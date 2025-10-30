@@ -34,7 +34,10 @@ function App(){
                 <nav className="flex gap-5 text-2xl  items-center">
                 <IoSearch />
                 <PiShoppingCartSimpleLight />
-                <CiUser />
+              <Link to="/signup">
+              <CiUser className="cursor-pointer text-2xl hover:text-red-600" />
+                </Link>
+
                 </nav>
                 
             

@@ -5,7 +5,8 @@ import pic from "./assets/rohitlogo1.avif"
 import { IoSearch } from "react-icons/io5";
 import { PiShoppingCartSimpleLight } from "react-icons/pi"
 import { CiUser } from "react-icons/ci";
-import pic2 from "./assets/rohit0.webp"
+import Singup from "./Signup";
+import pic2 from "./assets/website_banner   new .webp"
 import pic7 from "./assets/rrrrrrrrrrrr.webp"
 import pic8 from "./assets/yyyyyyyyyyyyy.webp"
 import pic9 from "./assets/ttttttttttt.webp"
@@ -14,10 +15,20 @@ import pic11 from "./assets/sssssssssssss.webp"
 import pic12 from "./assets/aaaaaaaaaaaa.webp"
 import pic13 from "./assets/hhhhhhhhhhh.webp"
 import pic14 from "./assets/fffffffffffff.webp"
+import { useNavigate } from "react-router-dom";
 
 import Porops from "./Porops";
 
 function Layout() {
+
+let navigate=useNavigate();
+
+      let gotosinup=()=>{
+         
+        navigate("/signup")
+
+      }
+
     return (
         <>
           {/* < Outlet/> */}
@@ -44,7 +55,10 @@ function Layout() {
                             <nav className="flex gap-5 text-2xl  items-center">
                             <IoSearch />
                             <PiShoppingCartSimpleLight />
-                            <CiUser />
+                          <CiUser onClick={gotosinup} />
+
+
+                         
                             </nav>
                             
                         
@@ -59,7 +73,8 @@ function Layout() {
 
                       <div className="w-full h-[100%] bg-amber-200 relative" >
                         <div className="w-full h-[100vh]">
-                          <img src={pic2} alt="" className="w-full" /> 
+                          <img src={pic2} alt="" className="w-full" />                     <div class="swiper-lazy-preloader swiper-lazy-preloader-white"></div>
+
 
 
                          <h1 className="mt-[-50%] ml-[2%] text-6xl text-amber-50 text-shadow-lg">Festive Specials <br />to Timeless Favourites ? </h1>
@@ -83,10 +98,12 @@ function Layout() {
                 <div  style={{ textAlign: 'center',margin: 'top' }} className="h-100  bg-sky-200 italic text-5xl font-bold">
                    <h1>Flavours for Every Moment </h1>
                    <div className="flex justify-center gap-22 m-10 h-30">
+
                    <img src={pic7} alt="" />
                     <img src={pic8} alt="" />
                     <img src={pic9} alt="" />
                     <img src={pic13} alt="" />
+
                   
                     </div>
                     <div className="flex justify-center gap-22 m-10 h-30">
